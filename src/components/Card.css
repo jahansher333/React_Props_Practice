@@ -1,0 +1,189 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(93, 94, 38);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.cards{
+    display: inline-flex;
+    padding: 20px;
+    margin: 20px;
+}
+    
+.Card {
+    background-color: rgb(255, 255, 255);
+    padding: 20px 10px 19px;
+    border-radius: 20px;
+    width: 250px;
+    box-shadow: 0 10px 10px rgb(86, 86, 88);
+    animation: fadeInUp 0.6s ease forwards;
+}
+.Card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.Card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.Card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.Card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.Card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.Card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.Card:nth-child(7) {
+    animation-delay: 0.7s;
+}
+
+.Card:nth-child(8) {
+    animation-delay: 0.8s;
+}
+
+.Card:nth-child(9) {
+    animation-delay: 0.9s;
+}
+
+.Card:nth-child(10) {
+    animation-delay: 1s;
+}
+
+/* Hover animation (pop effect) */
+.Card:hover {
+    transform: translateY(-10px) scale(1);
+    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.Card .img{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.img img{
+    border: 3px solid rgba(241, 241, 215, 0.3);
+    border-radius: 50% ;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    padding: 3px;
+}
+.img span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+   padding: 5px;
+    border: 1px solid rgba(224, 224, 214,0.3);
+   border-radius: 10px;
+   font-size: 15px;
+   font-weight: 400;
+}
+
+.Card .detail{
+    margin-top: 3px;
+    display: flex;
+    flex-direction: column;
+    gap: -10px;
+}
+
+.detail .company{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+    width: 100%;
+}
+
+.company .title{
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(33, 33, 33);
+}
+.company .Timing{
+    font-size: 14px;
+    color: gray;
+}
+
+.detail .rool{
+    margin: 5px 0;
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(55, 55, 55);
+}
+
+.detail .time_rool{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+}
+
+.time_rool span{
+    background-color: rgb(199, 197, 197,0.3);
+    padding: 4px 7px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+.line{
+    margin-top: 40px;
+}
+
+.btn_loc{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn_loc h1{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.btn_loc p{
+    font-size: 14px;
+    font-weight: 300;
+    color: rgb(165, 165, 165);
+}
+
+.btn_loc .btn{
+    font-size: 15px;
+    font-weight: 400;
+   border-radius: 10px;
+   border: 1px solid rgb(61, 60, 60);
+   background-color: rgb(36, 35, 35);
+   padding: 5px 10px;
+   color: #fff;
+}
